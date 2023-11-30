@@ -1,4 +1,5 @@
 ### Project Overview:
+Using the concepts learned in this Course and adding Up to them to Create RTOS(Real Time Operating System)
 ## Goals and Motivation:
 * Simulate the behavior of a Real-Time Operating System (RTOS) in a virtual environment.
 * Understand task scheduling, prioritization, and context switching.
@@ -10,8 +11,7 @@
 ### RTOS Choice:
 * FreeRTOS
 ### Open Source Projects:
-* RTOS Source Code
-* source code of the chosen RTOS in project.
+[FreeRTOS](https://github.com/FreeRTOS/FreeRTOS-Kernel)
 ### Project Components:
 ## Task Scheduling:
 * Implement a set of tasks with different priorities.
@@ -20,6 +20,8 @@
 * Simulate context switching between tasks.
 * Monitor the impact of context switch time on system responsiveness.
 ### Previous Assignment Content:
+[Assignment-3](https://github.com/cu-ecen-aeld/assignments-3-and-later-youssef456)
+[Assignment-6-Yocto](https://github.com/cu-ecen-aeld/assignment-6-youssef456)
 * Useful Concepts:
 * Leverage concepts learned in previous assignments related to Linux kernel modules, process scheduling, and system calls.
 ### Virtual Environment:
