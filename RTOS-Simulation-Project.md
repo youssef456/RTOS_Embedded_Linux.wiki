@@ -2,21 +2,16 @@
 ## Goals and Motivation:
 * Simulate the behavior of a Real-Time Operating System (RTOS) in a virtual environment.
 * Understand task scheduling, prioritization, and context switching.
-Diagram:
-* a diagram illustrating the overall architecture of your RTOS simulation.
-## Technical Details:
 
 ### Target Build System:
-* standard Linux distribution for development and testing.
+* Yocto
 ### Hardware Platform:
-Simulate the target hardware using a virtual machine (VM) like QEMU.
+* Simulate the target hardware using a virtual machine (VM) like QEMU.
 ### RTOS Choice:
 * FreeRTOS
 ### Open Source Projects:
-
-### RTOS Source Code:
+* RTOS Source Code
 * source code of the chosen RTOS in project.
-* attribution and licensing requirements.
 ### Project Components:
 ## Task Scheduling:
 * Implement a set of tasks with different priorities.
@@ -27,8 +22,6 @@ Simulate the target hardware using a virtual machine (VM) like QEMU.
 ### Previous Assignment Content:
 * Useful Concepts:
 * Leverage concepts learned in previous assignments related to Linux kernel modules, process scheduling, and system calls.
-Additional Content:
-
 ### Virtual Environment:
 * virtual environment using QEMU or another VM solution.
 * Ensure that the simulated environment reflects the characteristics of embedded systems.
@@ -39,9 +32,7 @@ Additional Content:
 * separate repositories for specific components (e.g., task scheduling, context switching).
 
 ### Team Collaboration:
-Youssef Assad
-Roles:
-Devolper: Youssef Assad
+Youssef Assad Role:Developer
 ### Schedule:
 ## Sprint 1 (Initial Setup and Task Scheduling):
 * setting up the virtual environment.
@@ -52,15 +43,3 @@ Devolper: Youssef Assad
 ## Sprint 3 (Documentation and Finalization):
 * Document the simulation process, challenges faced, and lessons learned.
 * Finalize the project and prepare for submission.
-### Submission:
-### Repository Links:
-the main project repository and any additional repositories for specific components.
-### README.md:
-a README.md file linking to the project overview.
-### Project Overview:
-all points mentioned in the assignment instructions.
-### Issues for Sprint 1:
-a detailed issues for Sprint 1 tasks, ensuring each issue has a Definition of Done (DoD).
-Peer Review:
-### Project Presentation:
-present the project overview and demonstrate the RTOS simulation.
