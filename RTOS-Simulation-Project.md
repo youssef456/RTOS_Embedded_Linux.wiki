@@ -1,5 +1,7 @@
 ### Project Overview:
 Using the concepts learned in this Course and adding Up to them to Create RTOS(Real Time Operating System)
+Diagram: 
+![Project Diagram](https://github.com/youssef456/RTOS_Embedded_Linux/blob/5bc2d4cd6ea477d014bbcbdcd36b745524a2451c/Diagram.jpg)
 ## Goals and Motivation:
 * Simulate the behavior of a Real-Time Operating System (RTOS) in a virtual environment.
 * Understand task scheduling, prioritization, and context switching.
