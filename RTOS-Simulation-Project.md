@@ -10,11 +10,11 @@ Diagram:
 * standard Linux distribution for development and testing.
 ### Hardware Platform:
 Simulate the target hardware using a virtual machine (VM) like QEMU.
-* RTOS Choice:
+### RTOS Choice:
 * FreeRTOS
 ### Open Source Projects:
 
-* RTOS Source Code:
+### RTOS Source Code:
 * source code of the chosen RTOS in project.
 * attribution and licensing requirements.
 ### Project Components:
@@ -25,18 +25,19 @@ Simulate the target hardware using a virtual machine (VM) like QEMU.
 * Simulate context switching between tasks.
 * Monitor the impact of context switch time on system responsiveness.
 ### Previous Assignment Content:
-
 * Useful Concepts:
 * Leverage concepts learned in previous assignments related to Linux kernel modules, process scheduling, and system calls.
 Additional Content:
 
-Virtual Environment:
+### Virtual Environment:
 * virtual environment using QEMU or another VM solution.
 * Ensure that the simulated environment reflects the characteristics of embedded systems.
 ### Source Code Organization:
+
 ### Repositories:
 * a repository for the overall project that includes the RTOS source code.
 * separate repositories for specific components (e.g., task scheduling, context switching).
+
 ### Team Collaboration:
 Youssef Assad
 Roles:
