@@ -22,8 +22,9 @@ Diagram:
 * Simulate context switching between tasks.
 * Monitor the impact of context switch time on system responsiveness.
 ### Previous Assignment Content:
-[Assignment-3](https://github.com/cu-ecen-aeld/assignments-3-and-later-youssef456)
-[Assignment-6-Yocto](https://github.com/cu-ecen-aeld/assignment-6-youssef456)
+* Building an Image using yocto
+* [Assignment-3](https://github.com/cu-ecen-aeld/assignments-3-and-later-youssef456)
+* [Assignment-6-Yocto](https://github.com/cu-ecen-aeld/assignment-6-youssef456)
 * Useful Concepts:
 * Leverage concepts learned in previous assignments related to Linux kernel modules, process scheduling, and system calls.
 ### Virtual Environment:
