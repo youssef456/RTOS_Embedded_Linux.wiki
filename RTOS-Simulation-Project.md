@@ -25,7 +25,6 @@ Diagram:
 * Building an Image using yocto
 * [Assignment-3](https://github.com/cu-ecen-aeld/assignments-3-and-later-youssef456)
 * [Assignment-6-Yocto](https://github.com/cu-ecen-aeld/assignment-6-youssef456)
-* Useful Concepts:
 * Leverage concepts learned in previous assignments related to Linux kernel modules, process scheduling, and system calls.
 ### Virtual Environment:
 * virtual environment using QEMU or another VM solution.
