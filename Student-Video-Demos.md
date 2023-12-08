@@ -22,6 +22,8 @@ Developing an RTOS comes with its set of challenges. I'll discuss some of the hu
 
 Working on the RTOS project provided valuable learning opportunities. I'll share insights into real-time system design, task prioritization, and the importance of synchronization in embedded systems.
 
+## Demo Outline
+
 1. Introduction
 Hello everyone, I'm excited to share with you the role I played in our project and specifically highlight the components I contributed to. In this demonstration, we'll delve into the task scheduling algorithm and various task management features that I worked on.
 
