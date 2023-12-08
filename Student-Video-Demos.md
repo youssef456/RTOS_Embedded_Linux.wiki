@@ -24,25 +24,25 @@ Working on the RTOS project provided valuable learning opportunities. I'll share
 
 ## Demo Outline
 
-#1. Introduction
+# 1. Introduction
 Hello everyone, I'm excited to share with you the role I played in our project and specifically highlight the components I contributed to. In this demonstration, we'll delve into the task scheduling algorithm and various task management features that I worked on.
 
-#2. Task Scheduling Algorithm
+# 2. Task Scheduling Algorithm
 Our task scheduling algorithm is a critical aspect of our real-time operating system (RTOS). I'll provide an overview of how it works and then demonstrate how task priorities are managed. This algorithm is crucial for ensuring that tasks are executed in a timely and efficient manner.
 
-#3. Task Management Features
+# 3. Task Management Features
 I'll give you an overview of the task management features that I implemented. This includes the creation, removal, and context switching of tasks. We'll go through a live demonstration to showcase how these functionalities work seamlessly together to manage different tasks in our real-time environment.
 
-#4. Real-Time Challenges
+# 4. Real-Time Challenges
 Developing a real-time system comes with its own set of challenges. I'll discuss the specific challenges we faced in meeting real-time constraints and how our RTOS effectively handles time-sensitive tasks. This section aims to give you insights into the complexities of ensuring tasks are executed within the specified time frames.
 
-#5. Code Walkthrough
+# 5. Code Walkthrough
 Let's take a brief walkthrough of the codebase related to my contributions. I'll explain the key components and structures that make our task scheduling and management system robust and efficient.
 
-#6. Challenges and Solutions
+# 6. Challenges and Solutions
 Real-time system development is never without its hurdles. I'll share some specific challenges we encountered during the implementation and discuss the solutions we implemented to overcome them. This section will provide valuable insights into problem-solving in the context of real-time constraints.
 
-#7. Lessons Learned
+# 7. Lessons Learned
 To conclude, I'll reflect on the lessons learned throughout the development process. Working on a real-time system has undoubtedly provided a wealth of experience, and I'll share some key takeaways that can be applied to future projects. This reflection will help us continuously improve and refine our approach to real-time system development.
 
 ## Conclusion
