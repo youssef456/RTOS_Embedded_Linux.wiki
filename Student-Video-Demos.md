@@ -6,7 +6,7 @@ Hello everyone! I'm Youssef, and I'm excited to present my contribution to our R
 
 ## Video Link
 
-[Link to My Final Project Video](https://github.com/youssef456/RTOS_Embedded_Linux/blob/ae8e8953fe7ae243cac33de274a7c1f8c8e4c9be/Simulation.mp4)
+[Link to My Final Project Video](https://drive.google.com/file/d/1mOq6lHFrkDm2GVmRGcuMq_HjYvsA0Q1O/view?usp=drive_link)
 
 ## Topics Covered
 
