@@ -10,7 +10,7 @@ Hello everyone! I'm Youssef, and I'm excited to present my contribution to our R
 
 ## Topics Covered
 
-### 1. Contribution Overview
+# 1. Contribution Overview
 
 In this project, my main responsibilities were focused on developing the scheduling algorithm and implementing task management functionalities. I'll walk you through the key features I worked on and their significance in the overall project.
 
