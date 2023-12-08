@@ -59,4 +59,4 @@ I welcome feedback and peer reviews on my video. Feel free to share your thought
 ## Additional Resources
 
 - [RTOS GitHub Repository](https://github.com/youssef456/RTOS_Embedded_Linux)
-- [RTOS Project Overview](<insert_link_to_project_overview>)
+- [RTOS Project Overview](https://github.com/youssef456/RTOS_Embedded_Linux/wiki/RTOS-Simulation-Project)
