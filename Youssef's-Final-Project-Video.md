@@ -1,5 +1,3 @@
-# Youssef's Final Project Video
-
 ## Overview
 
 Hello everyone! I'm Youssef, and I'm excited to present my contribution to our Real-Time Operating System (RTOS) project. In this video, I'll provide an overview of the specific components I worked on and share some insights into the challenges and lessons learned throughout the project.
