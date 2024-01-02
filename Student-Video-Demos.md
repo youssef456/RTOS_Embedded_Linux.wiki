@@ -18,12 +18,12 @@ In this project, my main responsibilities were focused on developing the schedul
 Absolutely, let's break it down into bullet points:
 
 ### 2. Challenges Faced
-## Developing our RTOS posed several challenges:
+# Developing our RTOS posed several challenges:
 * Navigating the intricacies of real-time constraints.
 * Addressing complexities to ensure tasks meet stringent timing requirements.
 * Implementing strategies for efficient task scheduling in a real-time operating system.
 ### 3. Lessons Learned
-## Engaging in the RTOS project provided valuable insights:
+# Engaging in the RTOS project provided valuable insights:
 * Effective real-time system design principles.
 * Nuances of task prioritization.
 * Critical role of synchronization mechanisms in embedded systems.
