@@ -4,9 +4,17 @@
 
 Hello everyone! I'm Youssef, and I'm excited to present my contribution to our Real-Time Operating System (RTOS) project. In this video, I'll provide an overview of the specific components I worked on and share some insights into the challenges and lessons learned throughout the project.
 
-## Video Link
-
+## Video Outline
 [Link to My Final Project Video](https://drive.google.com/file/d/1mOq6lHFrkDm2GVmRGcuMq_HjYvsA0Q1O/view?usp=drive_link)
+
+### The video demonstrates:
+
+* Explain the implemented scheduling algorithm.
+* Demonstrate how task priorities are managed.
+* Task Management Features
+* Showcase task creation, removal, and context switching.
+* Demonstrate the task management functionalities in action.
+* Real-Time Challenges
 
 ## Topics Covered
 
