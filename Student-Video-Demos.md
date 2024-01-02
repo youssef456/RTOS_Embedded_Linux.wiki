@@ -16,20 +16,12 @@ Hello everyone! I'm Youssef, and I'm excited to present my contribution to our R
 * Demonstrate the task management functionalities in action.
 * Real-Time Challenges
 
-## Topics Covered
-
-# 1. Contribution Overview
-
-In this project, my main responsibilities were focused on developing the scheduling algorithm and implementing task management functionalities. I'll walk you through the key features I worked on and their significance in the overall project.
-
-
-Absolutely, let's break it down into bullet points:
-
 ## 2. Challenges Faced
 ### Developing our RTOS posed several challenges:
 * Navigating the intricacies of real-time constraints.
 * Addressing complexities to ensure tasks meet stringent timing requirements.
 * Implementing strategies for efficient task scheduling in a real-time operating system.
+
 ## 3. Lessons Learned
 ### Engaging in the RTOS project provided valuable insights:
 * Effective real-time system design principles.
