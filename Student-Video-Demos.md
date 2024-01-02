@@ -14,13 +14,20 @@ Hello everyone! I'm Youssef, and I'm excited to present my contribution to our R
 
 In this project, my main responsibilities were focused on developing the scheduling algorithm and implementing task management functionalities. I'll walk you through the key features I worked on and their significance in the overall project.
 
+
+Absolutely, let's break it down into bullet points:
+
 ### 2. Challenges Faced
-
-Developing an RTOS comes with its set of challenges. I'll discuss some of the hurdles I faced during the implementation, such as dealing with real-time constraints and ensuring efficient task scheduling.
-
+## Developing our RTOS posed several challenges:
+* Navigating the intricacies of real-time constraints.
+* Addressing complexities to ensure tasks meet stringent timing requirements.
+* Implementing strategies for efficient task scheduling in a real-time operating system.
 ### 3. Lessons Learned
-
-Working on the RTOS project provided valuable learning opportunities. I'll share insights into real-time system design, task prioritization, and the importance of synchronization in embedded systems.
+## Engaging in the RTOS project provided valuable insights:
+* Effective real-time system design principles.
+* Nuances of task prioritization.
+* Critical role of synchronization mechanisms in embedded systems.
+* Reflect on the lessons learned that will shape future endeavors in system development.
 
 ## Demo Outline
 
